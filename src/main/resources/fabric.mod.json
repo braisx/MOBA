@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "arcane_legacy",
+  "version": "${version}",
+  "name": "Arcane Legacy",
+  "description": "O Legado dos Poderes — transforme o Minecraft em um RPG de fantasia: desperte, evolua, domine 8 classes de poder e torne-se uma Lenda Arcana.",
+  "authors": ["Você"],
+  "license": "MIT",
+  "icon": "assets/arcane_legacy/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.arcanelegacy.ArcaneLegacy"],
+    "client": ["com.arcanelegacy.client.ArcaneLegacyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

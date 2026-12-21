@@ -1,0 +1,94 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:boss_heart",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 6,
+        "max": 12
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:arcane_essence",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:blade_epic",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:blade_legendary",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:blade_mythic",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:spear_epic",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:spear_legendary",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:spear_mythic",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:staff_epic",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:staff_legendary",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "arcane_legacy:staff_mythic",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_star"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.25
+        }
+      ]
+    }
+  ]
+}

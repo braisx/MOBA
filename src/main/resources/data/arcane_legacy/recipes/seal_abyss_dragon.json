@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    }
+  ],
+  "result": {
+    "item": "arcane_legacy:seal_abyss_dragon"
+  }
+}

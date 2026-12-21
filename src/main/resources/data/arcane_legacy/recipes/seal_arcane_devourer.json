@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:boss_heart"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "result": {
+    "item": "arcane_legacy:seal_arcane_devourer"
+  }
+}

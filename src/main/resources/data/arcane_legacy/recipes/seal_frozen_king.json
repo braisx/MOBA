@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "arcane_legacy:arcane_essence"
+    },
+    {
+      "item": "minecraft:blue_ice"
+    },
+    {
+      "item": "minecraft:blue_ice"
+    },
+    {
+      "item": "minecraft:blue_ice"
+    }
+  ],
+  "result": {
+    "item": "arcane_legacy:seal_frozen_king"
+  }
+}
